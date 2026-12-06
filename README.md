@@ -1,4 +1,7 @@
-# INF-133
-Nombre: Mauricio Alejandro Suxo Andrade
-CI: 10084699 lp
-RU: 1845193
+# Servicios web en Python (INF-133)
+
+Prácticas de clase sobre servidores y clientes web.
+
+- `Servicios REST - tarea/`: servidor y cliente REST.
+- `Servicios SOAP - tarea/`: servidor y cliente SOAP.
+- `clase26-02/`, `clase28-02/`: ejercicios en clase.
